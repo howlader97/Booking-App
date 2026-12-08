@@ -30,7 +30,3 @@ migrate_working_dir/
 .pub-cache/
 .pub/
 /build/
-
-
-config.bat
-node_modules
